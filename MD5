@@ -1,0 +1,15 @@
+ab54b9900c7e6c79f39d0d7bf52c73ae *DESCRIPTION
+b65588cd49db1085970cda20e5030146 *LICENSE
+f0f5b95852c2fa0efeaa877de0f84154 *NAMESPACE
+6816be622c3abd80b8c6e84ebb3a8b92 *NEWS.md
+80316295f67bd5a9f4be54757a4c58b5 *R/calculate_who_risk.R
+dcdc635045a7b7e30b4eb600de605057 *R/utils.R
+cd5e4590de3095d910c08196fc3ec581 *README.md
+7d3bab6a4a130173041c79c5d0a5c3ac *inst/WORDLIST
+7f99e625eb77d34017ce79de23bc7695 *man/WHORiskCalculator-package.Rd
+da5cabc8d2bc92055ed2849259073446 *man/calculate_who_risk.Rd
+302c6d830bd54620cdd4179d050f00dd *man/calculate_who_risk_nonlab.Rd
+b8b9e10cfa1ce427b01a20c724672f2a *man/country_to_region.Rd
+65647a2ff4b6e5dc9f320d5dc2a7e0b0 *man/get_country_codes.Rd
+c608bf47ba7aa09926b80224da0ed3cc *man/get_regions.Rd
+0622a97a2aaa3c342f09636052c2d7f5 *tests/spelling.R
