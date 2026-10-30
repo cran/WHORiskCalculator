@@ -8,7 +8,9 @@
 \description{
 Calculate 10-year cardiovascular disease (CVD) risk using the 2019 WHO
 risk prediction models. This package implements both laboratory-based and
-non-laboratory-based models, recalibrated for 21 global regions.
+non-laboratory-based models, recalibrated to 21 global regions (default,
+as in the published WHO risk charts) or, optionally, to individual
+countries.
 }
 \references{
 Kaptoge S, Pennells L, De Bacquer D, et al. World Health Organization
@@ -17,7 +19,12 @@ global regions. Lancet Glob Health. 2019;7(10):e1332-e1345.
 doi:10.1016/S2214-109X(19)30318-3
 }
 \author{
-\strong{Maintainer}: Andrea Pedot \email{andrea.pedot@unimi.it}
+\strong{Maintainer}: Andrea Pedot \email{andrea.pedot@unimi.it} [contributor]
+
+Authors:
+\itemize{
+  \item WHO CVD Risk Chart Working Group
+}
 
 }
 \keyword{internal}
